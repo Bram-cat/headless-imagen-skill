@@ -15,6 +15,34 @@ This is useful when an agent needs a hero image, icon, illustration, empty-state
 
 It does **not** crop a browser screenshot by default.
 
+## One-line NPX install
+
+Install directly from GitHub with npx:
+
+```bash
+npx github:Bram-cat/headless-imagen-skill
+```
+
+This symlinks the skill into:
+
+```text
+~/.agents/skills/headless-imagen
+```
+
+If you want a physical copy instead of a symlink:
+
+```bash
+npx github:Bram-cat/headless-imagen-skill -- --copy
+```
+
+Uninstall:
+
+```bash
+npx github:Bram-cat/headless-imagen-skill -- --uninstall
+```
+
+After install, restart your agent or run `/reload`.
+
 ## Prerequisites
 
 ### Required

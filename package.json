@@ -1,4 +1,24 @@
 {
+  "name": "headless-imagen-skill",
+  "version": "1.0.0",
+  "description": "Agent skill for generating ChatGPT images through Chromium + Playwright and downloading them to ~/Downloads.",
+  "license": "MIT",
+  "type": "commonjs",
+  "bin": {
+    "headless-imagen-skill": "bin/install.js",
+    "install-headless-imagen": "bin/install.js"
+  },
+  "files": [
+    "bin/",
+    "scripts/",
+    "SKILL.md",
+    "REFERENCE.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "check": "node --check bin/install.js && node --check scripts/generate-chatgpt-image-playwright.js"
+  },
   "dependencies": {
     "playwright-core": "^1.60.0"
   }
